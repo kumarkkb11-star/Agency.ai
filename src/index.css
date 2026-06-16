@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:wght@500&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+*{
+  font-family: "Manrope", sans-serif;
+  font-weight:500;
+  /* cursor: none; */
+}
+
+@theme{
+  --color-primary: #4F46E5;
+}
